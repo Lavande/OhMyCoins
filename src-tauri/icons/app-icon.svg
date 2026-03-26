@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <!-- Inset ~12% per side so Dock / squircle mask matches typical macOS icon optical weight -->
+  <g transform="translate(512 512) scale(0.76) translate(-512 -512)">
+    <rect width="1024" height="1024" rx="224" fill="#E07A5F" />
+    <rect x="220" y="282" width="340" height="110" rx="55" fill="rgba(255,255,255,0.82)" />
+    <rect x="220" y="427" width="480" height="110" rx="55" fill="rgba(255,255,255,0.92)" />
+    <rect x="220" y="572" width="584" height="110" rx="55" fill="#FFFFFF" />
+  </g>
+</svg>
